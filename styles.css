@@ -38,6 +38,8 @@ h2 { margin-top: 18px; font-size: clamp(38px,4.2vw,56px); line-height: 1.25; fon
 .button-lime { color: var(--ink); background: var(--lime); }
 .button-dark { color: var(--paper); background: var(--ink); }
 .button-outline { color: var(--ink); border-color: #b3c0ac; }
+.button-ghost { color: #f4f7ef; background: transparent; border-color: #9aaf88; }
+.button-paper { color: var(--ink); background: #f7fbf0; border-color: #c3d4b2; }
 .status-dot { display: inline-block; width: 5px; height: 5px; flex: none; border-radius: 50%; background: var(--lime); }
 .check-list { display: grid; gap: 14px; padding: 0; margin: 28px 0; list-style: none; font-size: 14px; }
 .check-list li { position: relative; padding-left: 24px; }
@@ -68,10 +70,9 @@ h2 { margin-top: 18px; font-size: clamp(38px,4.2vw,56px); line-height: 1.25; fon
 .hero h1 em { color: var(--lime); font-style: normal; }
 .hero-description { color: #c3cebe; font-size: 15px; line-height: 1.9; }
 .hero-description strong { color: #e3eedb; font-weight: 550; }
-.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 32px; }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 16px; margin-top: 32px; }
+.hero-actions .button, .download-actions .button { max-width: 100%; }
 .hero-meta { margin-top: 16px; color: #a6b49f; font-size: 11px; }
-.platform-coming { display: inline-flex; align-items: baseline; gap: 9px; color: #d8e2d1; font-size: 15px; white-space: nowrap; }
-.platform-coming small { color: #b2c0a9; font-size: 12px; }
 .hero-proof { position: relative; width: min(340px,100%); align-self: end; justify-self: end; margin-bottom: 0; padding: 12px; border: 1px solid #ffffff45; border-radius: 20px; background: #eff5e9e8; box-shadow: 0 24px 60px #0003; }
 .hero-bottom { display: flex; justify-content: flex-end; padding-block: 0 24px; }
 .hero-bottom a { display: flex; align-items: center; gap: 18px; color: #c0cfb6; font-size: 11px; }
@@ -144,6 +145,7 @@ h2 { margin-top: 18px; font-size: clamp(38px,4.2vw,56px); line-height: 1.25; fon
 .plan-highlight small { color: #5d6d55; font-size: 14px; font-weight: 400; letter-spacing: 0; }
 .plan-highlight > span { display: block; margin-top: 5px; color: #5d6d55; font-size: 12px; }
 .plan-card .check-list { flex: 1; color: #4d6044; }
+.plan-downloads { display: grid; gap: 10px; }
 .plan-card .button { width: 100%; justify-content: space-between; }
 .plan-pro { background: #e4edd8; border-color: #b9cda4; }
 .plan-pro .fine-print { margin-top: 14px; font-size: 11px; }
@@ -162,9 +164,7 @@ h2 { margin-top: 18px; font-size: clamp(38px,4.2vw,56px); line-height: 1.25; fon
 .download { padding-block: 88px; background: var(--lime); color: var(--ink); }
 .download-layout { display: flex; align-items: center; justify-content: space-between; gap: 50px; }
 .download h2 { margin-top: 0; font-size: 64px; }
-.download-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 35px; }
-.download .platform-coming { color: #354d27; }
-.download .platform-coming small { color: #4f633e; }
+.download-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 16px; margin-top: 35px; }
 .download-requirement { margin-top: 16px; color: #4f633e; font-size: 12px; }
 .download-help { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; margin-top: 24px; color: #4d633b; font-size: 12px; }
 .copy-contact { padding: 4px 0; background: transparent; color: #304d1d; font-size: 13px; user-select: text; }
@@ -192,6 +192,8 @@ html:not(.has-js) .connection-panel + .connection-panel, html:not(.has-js) .faq-
   .button-lime:hover { background: #e1ffb7; }
   .button-dark:hover { background: #30432a; }
   .button-outline:hover { border-color: #809c68; background: #edf3e5; }
+  .button-ghost:hover { color: var(--ink); background: var(--lime); border-color: var(--lime); }
+  .button-paper:hover { background: #fff; border-color: #8ea56a; }
   .nav-links a:hover,.nav-cta:hover { color: var(--lime); }
   .nav-cta:hover { border-color: #a1bd84; }
   .connection-options button:hover b { color: var(--lime); }
