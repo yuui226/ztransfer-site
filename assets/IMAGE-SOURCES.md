@@ -23,3 +23,6 @@ Color palette: restrained ice blue, petrol teal, deep forest green, charcoal and
 Constraints: landscape only; no person, buildings, tent, boat, wildlife, camera, phone, product, UI, typography, logo, watermark or frames. Not oversaturated, not HDR, not fantasy. Deliver a single photographic image.
 ```
 
+## 山脊封面
+
+2026-12-14 使用 OpenAI image_gen 生成的概念影像。橙色外套的徒步者站在雾中的绿色山脊上，供封面切换和原片传输动效使用。保留原构图，转为 1672 × 941 WebP，质量 91，249236 字节。该画面不代表实际拍摄地点、用户案例或相机画质测试。

@@ -15,16 +15,6 @@
   min-width: 0;
   color: var(--feature-ink);
 }
-.remote .feature-browser {
-  --feature-ink: #e2ecd8;
-  --feature-muted: #b7c6aa;
-  --feature-line: #8fa67a48;
-  --feature-surface: #c3d8ad09;
-  --feature-hover: #c3d8ad14;
-  --feature-selected: #d4f6a01c;
-  --feature-selected-line: #a7c57c;
-  --feature-accent: #d4f6a0;
-}
 .feature-browser-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
 .feature-browser-head h3 { margin: 0; color: var(--feature-ink); font-size: 21px; font-weight: 550; line-height: 1.4; letter-spacing: -.03em; }
 .feature-browser-head > span { flex: none; color: var(--feature-muted); font: 10px/1.5 var(--mono); letter-spacing: .04em; }

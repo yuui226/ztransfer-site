@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#151916">
+<meta name="theme-color" content="#102724">
 <title>Z传 ZTransfer — 原片到手，分享顺手</title>
 <meta name="description" content="Z传，轻巧好用的尼康相机手机伴侣。原片直传、批量选片、照片调色、监看遥控，一个 App 完成。Android 与 iOS 均可免费下载。">
 <link rel="canonical" href="https://www.ztransfer.top/">
@@ -12,18 +12,17 @@
 <meta property="og:title" content="Z传 — 原片到手，分享顺手">
 <meta property="og:description" content="小体积，大用处。原片直传、批量选片、照片调色、监看遥控，一个 App 完成。Android 与 iOS 均可免费下载。">
 <meta property="og:url" content="https://www.ztransfer.top/">
-<meta property="og:image" content="https://www.ztransfer.top/assets/alpine-dawn.webp">
-<meta property="og:image:width" content="1600">
-<meta property="og:image:height" content="901">
+<meta property="og:image" content="https://www.ztransfer.top/assets/ridge.webp">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Z传 ZTransfer","applicationCategory":"MultimediaApplication","operatingSystem":"Android 8.0+, iOS 16.0+","url":"https://www.ztransfer.top/","downloadUrl":"https://apk.ztransfer.top/ZTransfer.apk","sameAs":"https://apps.apple.com/app/id6830945574","description":"面向尼康相机的独立手机工具，支持照片与视频传输、选片、照片效果、监看与遥控。Android 提供官方安装包，iOS 版可在 App Store 免费下载。"}</script>
 <link rel="icon" type="image/png" href="icon-320.png">
-<link rel="preload" as="image" href="assets/alpine-dawn.webp" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=20261204ios1">
-<link rel="stylesheet" href="screenshots.css?v=20261022design2">
-<link rel="stylesheet" href="feature-guide.css?v=20261022design2">
-<script src="app.js?v=20261022design2" defer></script>
-
+<link rel="preload" as="image" href="assets/ridge.webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=20261214">
+<link rel="stylesheet" href="screenshots.css?v=20261214">
+<link rel="stylesheet" href="feature-guide.css?v=20261214">
+<script src="app.js?v=20261214" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">跳转到主要内容</a>
@@ -61,73 +60,731 @@
 <symbol id="guide-i-spark" viewBox="0 0 24 24"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></symbol>
 <symbol id="guide-i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4"/></symbol>
 <symbol id="guide-i-message" viewBox="0 0 24 24"><path d="M3 3h18v14H9l-6 4Zm4 5h10M7 12h6"/></symbol>
+<path id="z-left" d="M39.56,35 L63.12,35 L61.64,39.94 L35.34,68.06 L53.2,68.06 L51.72,73 L28.16,73 L29.64,68.06 L55.94,39.94 L38.08,39.94 Z"/>
+<path id="z-right" d="M56.28,35 L79.84,35 L78.36,39.94 L52.06,68.06 L69.92,68.06 L68.44,73 L44.88,73 L46.36,68.06 L72.66,39.94 L54.8,39.94 Z"/>
+<mask id="z-gap" maskUnits="userSpaceOnUse" x="26" y="32" width="56" height="44">
+  <rect x="26" y="32" width="56" height="44" fill="white"/>
+  <use href="#z-right" fill="black" stroke="black" stroke-width="4.6" stroke-linejoin="round"/>
+</mask>
+<g id="z-mark">
+  <use href="#z-left" mask="url(#z-gap)"/><use href="#z-right"/>
+</g>
+<symbol id="i-android" viewBox="0 0 24 24">
+  <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0ZM7 14a1 1 0 1 0 0-2 1 1 0 1 0 0 2m10 0a1 1 0 1 0 0-2 1 1 0 1 0 0 2"/>
+  <path d="m7 9-2.6-4.5m12 4.5 2.6-4.5"/>
+</symbol>
+<symbol id="i-apple" viewBox="0 0 24 24">
+  <path fill="currentColor" stroke="none" d="M17.2 1c.1 1.6-.6 3-1.5 3.9-.9 1-2.3 1.8-3.7 1.6-.2-1.4.6-3 1.5-3.9A5.6 5.6 0 0 1 17.2 1Zm3.6 7.8c-3.9 2.3-3.7 7.2.6 9-.9 2.1-2.7 5.2-4.7 5.2-1.6 0-2.3-1-4.1-1s-2.8 1-4.1 1c-1.6 0-3.2-2.1-4.2-3.9-2.4-4.4-2.2-10.3 2-12a5.2 5.2 0 0 1 4.3 0c1.7.7 1.9.7 3.4.1 2.5-1 5-.8 6.8 1.6Z"/>
+</symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="i-aperture" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m14.3 8-3.4-5.9M9.7 8H3m4.4 4L4 17.9m5.7-1.9 3.4 5.9m1.2-5.9H21m-4.4-4L20 6.1"/></symbol>
 </svg>
-<header class="site-header"><nav class="nav wrap" aria-label="主导航">
-<a class="brand" href="#" aria-label="Z传，返回首页"><img src="icon-320.png" width="34" height="34" alt=""><span>Z传 <small>ZTRANSFER</small></span></a>
-<button class="menu-toggle" type="button" aria-label="打开导航" aria-controls="nav-links" aria-expanded="false"><span></span><span></span></button>
-<div class="nav-links" id="nav-links"><a href="#workflow">探索功能</a><a href="#connect">连接方式</a><a href="#plans">版本权益</a><a href="#faq">常见问题</a></div>
-<a class="nav-cta" href="#download">免费下载 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-</nav></header>
+
+<div class="launch" aria-hidden="true" hidden>
+  <div class="launch-dim"></div>
+  <svg width="100%" height="100%">
+    <g class="launch-art">
+      <path fill="var(--paper)" fill-rule="evenodd" d="M-5000 -5000H5000V5000H-5000Z M61.64 39.94H72.66L46.36 68.06H35.34Z"/>
+      <use href="#z-left"/>
+      <use href="#z-right" fill="var(--paper)" stroke="var(--paper)" stroke-width="4.6" stroke-linejoin="round"/>
+      <use href="#z-right"/>
+    </g>
+  </svg>
+</div>
+<script>
+  if (!location.hash && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    document.querySelector('.launch').hidden = false;
+  }
+</script>
+<header class="site-header">
+  <nav class="nav wide" aria-label="主导航">
+    <a class="brand" href="#main" aria-label="Z传，返回首页"><svg aria-hidden="true" viewBox="28 35 52 38"><use href="#z-mark"/></svg>Z传</a>
+    <button class="menu-toggle" type="button" aria-label="打开导航" aria-controls="nav-links" aria-expanded="false"><span></span><span></span></button>
+    <div class="nav-links" id="nav-links">
+      <a href="#workflow">探索功能</a><a href="#connect">连接方式</a><a href="#plans">版本权益</a><a href="#faq">常见问题</a>
+    </div>
+    <a class="nav-cta" href="#download">免费下载 <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+  </nav>
+</header>
 <main id="main">
-<section class="hero" aria-labelledby="hero-title">
-<div class="hero-art" aria-hidden="true"><img src="assets/alpine-dawn.webp" alt="" width="1600" height="901" fetchpriority="high"><div class="hero-art-shade"></div></div>
-<div class="hero-content wrap"><div class="hero-copy">
-<p class="eyebrow hero-eyebrow"><span class="status-dot"></span> 尼康相机 × 手机</p>
-<h1 id="hero-title">原片到手，<br><em>分享顺手。</em></h1>
-<p class="hero-description"><strong>Android 安装包约 3.3 MB，小体积，大用处。</strong><br>选片、传图、调色、监看遥控，都在手机上完成。</p>
-<div class="hero-actions"><a class="button button-lime" href="https://apk.ztransfer.top/ZTransfer.apk"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> 免费下载 Android 版</a><a class="button button-ghost" href="https://apps.apple.com/app/id6830945574">App Store 下载 iOS 版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<p class="hero-meta">Android 8.0 及以上 · iOS 16 及以上</p></div>
-<div class="hero-proof hero-real-proof" aria-label="原片传输实际截图"><span class="app-crop" style="aspect-ratio:1010/278"><img src="assets/screenshots/queue.webp" alt="已完成的 NEF 原片传输任务" width="1080" height="2374" loading="lazy" decoding="async" style="width:106.930693%;height:853.956835%;left:-3.465347%;top:-516.546763%"></span></div>
-</div><div class="hero-bottom wrap"><a href="#workflow" aria-label="向下探索功能">向下探索 <span>↓</span></a></div>
-</section>
-<section class="workflow section-light" id="workflow"><div class="wrap">
-<article class="gallery-story" id="panel-select" aria-labelledby="gallery-title">
-<div class="gallery-heading"><p class="eyebrow">01 / 选片与传输</p><h2 id="gallery-title">照片归好类，<br>好片一键传。</h2><p class="section-lead">连拍成组，按日期、类型与评级筛选。<br>逐张挑，整组传，好片一次带走。</p></div>
-<figure class="app-showcase showcase-selection reveal"><div class="showcase-stage"><div class="shot-card shot-main"><span class="app-crop" style="aspect-ratio:1012/2070"><img src="assets/screenshots/gallery.webp" alt="相机照片按日期分组，NEF 与 JPG 一起浏览" width="1080" height="2374" loading="lazy" decoding="async" style="width:106.719368%;height:114.685990%;left:-3.359684%;top:-6.666667%"></span></div><div class="shot-card shot-detail"><span class="app-crop" style="aspect-ratio:812/734"><img src="assets/screenshots/filters.webp" alt="筛选面板：类型、保护、连拍、未传与日期" width="1080" height="2374" loading="lazy" decoding="async" style="width:133.004926%;height:323.433243%;left:-16.502463%;top:-37.057221%"></span></div></div></figure>
-<div class="gallery-settings"><section class="feature-browser" data-feature-browser aria-label="使用设置"><header class="feature-browser-head"><h3>使用设置</h3></header>
-<div class="feature-categories" role="tablist" aria-label="使用设置分类"><button type="button" role="tab" id="settings-category-0" aria-controls="settings-group-0" aria-selected="true" tabindex="0">传输</button><button type="button" role="tab" id="settings-category-1" aria-controls="settings-group-1" aria-selected="false" tabindex="-1">照片列表</button><button type="button" role="tab" id="settings-category-2" aria-controls="settings-group-2" aria-selected="false" tabindex="-1">照片效果</button><button type="button" role="tab" id="settings-category-3" aria-controls="settings-group-3" aria-selected="false" tabindex="-1">外观与操作</button><button type="button" role="tab" id="settings-category-4" aria-controls="settings-group-4" aria-selected="false" tabindex="-1">版本与反馈</button></div>
-<div class="feature-groups"><div class="feature-group" role="tabpanel" id="settings-group-0" aria-labelledby="settings-category-0"><h4 class="feature-group-title">传输</h4><div class="feature-buttons" role="group" aria-label="传输功能"><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-0-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-folder"/></svg></span><span>传输目录</span></button><button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-0-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-folders"/></svg></span><span>存放方式</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-0-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span><span>实时传输</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-0-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span>选完再传</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="settings-group-1" aria-labelledby="settings-category-1"><h4 class="feature-group-title">照片列表</h4><div class="feature-buttons" role="group" aria-label="照片列表功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-1-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><span>每行数量</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-1-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-stack"/></svg></span><span>连拍成组</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-1-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-touch"/></svg></span><span>照片操作</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-1-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-calendar"/></svg></span><span>照片加载范围</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="settings-group-2" aria-labelledby="settings-category-2"><h4 class="feature-group-title">照片效果</h4><div class="feature-buttons" role="group" aria-label="照片效果功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-2-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-toggle"/></svg></span><span>照片效果开关</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-2-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg></span><span>编辑照片效果</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="settings-group-3" aria-labelledby="settings-category-3"><h4 class="feature-group-title">外观与操作</h4><div class="feature-buttons" role="group" aria-label="外观与操作功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-3-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-theme"/></svg></span><span>明暗</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-1"><span class="guide-mark" aria-hidden="true">A/文</span><span>语言</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-layers"/></svg></span><span>按钮风格</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-touch"/></svg></span><span>触感反馈</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-screen"/></svg></span><span>屏幕常亮</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="settings-group-4" aria-labelledby="settings-category-4"><h4 class="feature-group-title">版本与反馈</h4><div class="feature-buttons" role="group" aria-label="版本与反馈功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-4-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-spark"/></svg></span><span>解锁高级版</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-calendar"/></svg></span><span>续费</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span><span>更新</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-phone"/></svg></span><span>换机</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-message"/></svg></span><span>反馈</span></button></div></div>
-</div><div class="feature-descriptions"><div class="feature-description" id="settings-description-0-0" tabindex="0"><h4>传输目录</h4><p>选择照片、RAW 和视频的保存文件夹。</p></div><div class="feature-description" id="settings-description-0-1" tabindex="0"><h4>存放方式</h4><p>统一保存，或按拍摄日期、文件类型分文件夹；效果图单独保存。</p></div><div class="feature-description" id="settings-description-0-2" tabindex="0"><h4>实时传输</h4><p>按所选类型，将新拍摄的全部、JPG、RAW 或视频自动加入队列。</p></div><div class="feature-description" id="settings-description-0-3" tabindex="0"><h4>选完再传</h4><p>挑选入队后不会立即传输，适合预览大图挑选照片时开启。</p></div><div class="feature-description" id="settings-description-1-0" tabindex="0"><h4>每行数量</h4><p>调整照片列表每行显示的数量。</p></div><div class="feature-description" id="settings-description-1-1" tabindex="0"><h4>连拍成组</h4><p>将连拍合为一组，展开后逐张查看。</p></div><div class="feature-description" id="settings-description-1-2" tabindex="0"><h4>照片操作</h4><p>切换点击与长按的预览、传输操作。</p></div><div class="feature-description" id="settings-description-1-3" tabindex="0"><h4>照片加载范围</h4><p>按有照片的日期计数。选「5日」会加载最近 5 个有照片的日期，没拍照的日子不计入。</p></div><div class="feature-description" id="settings-description-2-0" tabindex="0"><h4>照片效果开关</h4><p>在照片列表的设置中控制是否生成效果图；关闭后保留参数。</p></div><div class="feature-description" id="settings-description-2-1" tabindex="0"><h4>编辑照片效果</h4><p>从照片列表打开设置，点卡片编辑；开启照片效果后，也可从 JPG 大图预览进入。</p></div><div class="feature-description" id="settings-description-3-0" tabindex="0"><h4>明暗</h4><p>跟随系统，或固定使用深色、浅色。</p></div><div class="feature-description" id="settings-description-3-1" tabindex="0"><h4>语言</h4><p>跟随系统，或选择应用语言。</p></div><div class="feature-description" id="settings-description-3-2" tabindex="0"><h4>按钮风格</h4><p>更换按钮的外观材质。</p></div><div class="feature-description" id="settings-description-3-3" tabindex="0"><h4>触感反馈</h4><p>开启或关闭操作时的振动。</p></div><div class="feature-description" id="settings-description-3-4" tabindex="0"><h4>屏幕常亮</h4><p>使用 App 时保持屏幕亮起。</p></div><div class="feature-description" id="settings-description-4-0" tabindex="0"><h4>解锁高级版</h4><p>免费用户可查看高级版权益并激活。</p></div><div class="feature-description" id="settings-description-4-1" tabindex="0"><h4>续费</h4><p>有到期时间的高级版用户可续费，延长有效期。</p></div><div class="feature-description" id="settings-description-4-2" tabindex="0"><h4>更新</h4><p>检查并下载新版本。</p></div><div class="feature-description" id="settings-description-4-3" tabindex="0"><h4>换机</h4><p>高级版可复制激活码，在新设备激活后，本机恢复免费版。</p></div><div class="feature-description" id="settings-description-4-4" tabindex="0"><h4>反馈</h4><p>复制客服 QQ 号。</p></div></div></section></div></article>
-<article class="transfer-story" id="panel-transfer" aria-labelledby="transfer-title"><div class="transfer-copy"><p class="eyebrow">从相机，到手机</p><h3 id="transfer-title">原片完整，进度清楚。</h3><p>NEF、JPEG 与视频，按原文件传输。<br>开启实时传输，新拍内容自动入队。</p><p class="transfer-detail">4GB 以上视频也能传，中断后可续传。</p><p class="fine-print">速度与大文件能力取决于设备、连接及存储条件。</p></div><figure class="transfer-visual reveal"><div class="shot-card"><span class="app-crop" style="aspect-ratio:1010/874"><img src="assets/screenshots/queue.webp" alt="传输、效果处理和完成状态，进度清晰可见" width="1080" height="2374" loading="lazy" decoding="async" style="width:106.930693%;height:271.624714%;left:-3.465347%;top:-95.995423%"></span></div></figure></article>
-</div></section>
-<section class="effects section-light" id="effects"><div class="wrap effects-layout">
-<div class="effects-copy"><p class="eyebrow">02 / 照片效果</p><h2>调出色彩，<br>留下署名。</h2><ul class="effects-points"><li><b>滤镜调色，颗粒添质感</b><p>选择滤镜或 LUT，搭配胶片颗粒，找到喜欢的色彩。</p></li><li><b>边框留白，水印落款</b><p>用边框衬托画面，用文字或 Logo 留下署名。</p></li><li><b>一套效果，整组出片</b><p>手机里的照片也能批量处理；效果另存，原片留底。</p></li></ul><p class="fine-print">照片效果适用于 JPG / JPEG；自定义水印需高级版。</p></div>
-<div class="effects-real reveal" aria-label="照片预览与完整效果设置"><div class="editor-composition"><div class="editor-heading"><span>效果</span><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg></div><div class="editor-preview"><img src="assets/effects-coast.webp" alt="阳光下的白墙、三角梅与蔚蓝海面" width="1200" height="800" loading="lazy" decoding="async"></div><div class="editor-settings"><div class="editor-setting"><span class="app-crop" style="aspect-ratio:912/223"><img src="assets/screenshots/editor.webp" alt="照片滤镜与强度设置" width="1080" height="2374" loading="lazy" decoding="async" style="width:118.421053%;height:1064.573991%;left:-9.210526%;top:-523.318386%"></span></div><div class="editor-setting"><span class="app-crop" style="aspect-ratio:912/223"><img src="assets/screenshots/editor.webp" alt="LUT 开关与 LUT 设置" width="1080" height="2374" loading="lazy" decoding="async" style="width:118.421053%;height:1064.573991%;left:-9.210526%;top:-636.322870%"></span></div><div class="editor-setting"><span class="app-crop" style="aspect-ratio:912/225"><img src="assets/screenshots/editor.webp" alt="胶片颗粒开关与强度设置" width="1080" height="2374" loading="lazy" decoding="async" style="width:118.421053%;height:1055.111111%;left:-9.210526%;top:-742.666667%"></span></div><div class="editor-setting"><span class="app-crop" style="aspect-ratio:912/204"><img src="assets/screenshots/editor.webp" alt="边框开关与边框设置" width="1080" height="2374" loading="lazy" decoding="async" style="width:118.421053%;height:1163.725490%;left:-9.210526%;top:-942.647059%"></span></div><div class="editor-setting"><span class="app-crop" style="aspect-ratio:888/200"><img src="assets/screenshots/local-effects.webp" alt="水印开关与水印设置" width="1080" height="2374" loading="lazy" decoding="async" style="width:121.621622%;height:1187.000000%;left:-10.810811%;top:-858.000000%"></span></div></div></div></div>
-</div></section>
-<section class="remote section-dark" id="remote"><div class="wrap remote-layout">
-<div class="remote-heading"><p class="eyebrow">03 / 监看与遥控</p><h2>取景在眼前，<br><span class="lime-text">操控在指尖。</span></h2><p class="section-lead">拨轮轻拖调参数，双指缩放看细节。<br>对焦、快门、曝光辅助与 LUT，随手掌握。</p></div>
-<figure class="remote-device reveal" aria-label="Z传监看与遥控界面"><div class="phone-shell"><div class="remote-composition"><span class="app-crop" style="aspect-ratio:1080/2208"><img src="assets/screenshots/remote.webp" alt="Z传完整监看界面及拍摄控制" width="1080" height="2374" loading="lazy" decoding="async" style="width:100.000000%;height:107.518116%;left:0.000000%;top:-5.072464%"></span><div class="remote-scene"><img src="assets/monitor-cat.webp" alt="一只歪头的橘猫坐在洒满阳光的工作台上" width="1200" height="800" loading="lazy" decoding="async"><div class="scene-mode" aria-hidden="true"><span>M</span><span>MF</span></div><span class="scene-focus" aria-hidden="true"></span><span class="scene-meter" aria-hidden="true"></span><span class="scene-fps" aria-hidden="true">16.9 fps</span></div></div></div></figure>
-<div class="remote-tools"><section class="feature-browser" data-feature-browser aria-label="监看工具"><header class="feature-browser-head"><h3>监看工具</h3></header>
-<div class="feature-categories" role="tablist" aria-label="监看工具分类"><button type="button" role="tab" id="monitor-category-0" aria-controls="monitor-group-0" aria-selected="false" tabindex="-1">基本操作</button><button type="button" role="tab" id="monitor-category-1" aria-controls="monitor-group-1" aria-selected="false" tabindex="-1">相机控制</button><button type="button" role="tab" id="monitor-category-2" aria-controls="monitor-group-2" aria-selected="true" tabindex="0">曝光与色彩</button><button type="button" role="tab" id="monitor-category-3" aria-controls="monitor-group-3" aria-selected="false" tabindex="-1">画面辅助</button><button type="button" role="tab" id="monitor-category-4" aria-controls="monitor-group-4" aria-selected="false" tabindex="-1">布局与工具</button></div>
-<div class="feature-groups"><div class="feature-group" role="tabpanel" id="monitor-group-0" aria-labelledby="monitor-category-0"><h4 class="feature-group-title">基本操作</h4><div class="feature-buttons" role="group" aria-label="基本操作功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-0-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-camera"/></svg></span><span>拍照与相机录像</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-focus"/></svg></span><span>画面操作</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg></span><span>拍摄参数</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg></span><span>回看</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-signal"/></svg></span><span>连接与电量</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="monitor-group-1" aria-labelledby="monitor-category-1"><h4 class="feature-group-title">相机控制</h4><div class="feature-buttons" role="group" aria-label="相机控制功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-1-0"><span class="guide-mark" aria-hidden="true">WB</span><span>白平衡</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-1"><span class="guide-mark" aria-hidden="true">AF</span><span>对焦模式</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-focus"/></svg></span><span>对焦区域</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-frame"/></svg></span><span>对焦框</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-preset"/></svg></span><span>优化校准</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-5"><span class="guide-mark" aria-hidden="true">PC</span><span>完全控制</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="monitor-group-2" aria-labelledby="monitor-category-2"><h4 class="feature-group-title">曝光与色彩</h4><div class="feature-buttons" role="group" aria-label="曝光与色彩功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-2-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-histogram"/></svg></span><span>直方图</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-zebra"/></svg></span><span>曝光辅助</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-2"><span class="guide-mark" aria-hidden="true">±EV</span><span>曝光尺</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-wave"/></svg></span><span>波形图</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-4"><span class="guide-mark" aria-hidden="true">LUT</span><span>LUT</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="monitor-group-3" aria-labelledby="monitor-category-3"><h4 class="feature-group-title">画面辅助</h4><div class="feature-buttons" role="group" aria-label="画面辅助功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-3-0"><span class="guide-mark" aria-hidden="true">HD</span><span>高清监看</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-3-1"><span class="guide-mark" aria-hidden="true">FPS</span><span>帧率显示</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-3-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-audio"/></svg></span><span>音频电平</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-3-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-record"/></svg></span><span>监看录制</span></button></div></div>
-<div class="feature-group" role="tabpanel" id="monitor-group-4" aria-labelledby="monitor-category-4"><h4 class="feature-group-title">布局与工具</h4><div class="feature-buttons" role="group" aria-label="布局与工具功能"><button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-4-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><span>参考线</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-level"/></svg></span><span>水平仪</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-expand"/></svg></span><span>反挤压</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-lock"/></svg></span><span>锁定布局</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-rotate"/></svg></span><span>旋转布局</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-5"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg></span><span>管理工具</span></button><button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-6"><span class="guide-mark" aria-hidden="true">DISP</span><span>横屏 DISP</span></button></div></div>
-</div><div class="feature-descriptions"><div class="feature-description" id="monitor-description-0-0" tabindex="0"><h4>拍照与相机录像</h4><p>圆形快门按钮可以拍照、开始或停止录像；长按对焦，松手拍摄，移出按钮取消。</p></div><div class="feature-description" id="monitor-description-0-1" tabindex="0"><h4>画面操作</h4><p>追焦功能下，点击画面选择追焦目标，再点一次取消追焦。双指缩放，放大后可拖动，双击还原。</p></div><div class="feature-description" id="monitor-description-0-2" tabindex="0"><h4>拍摄参数</h4><p>按住拨轮上下拖动可快速调节曝光补偿、ISO、光圈和快门速度；ISO 上的 AUTO 按钮为自动 ISO 开关。</p></div><div class="feature-description" id="monitor-description-0-3" tabindex="0"><h4>回看</h4><p>照片模式下查看最新照片：左右翻页，双击或双指缩放，单击退出。同名 JPG+NEF 只显示一次。</p></div><div class="feature-description" id="monitor-description-0-4" tabindex="0"><h4>连接与电量</h4><p>顶部显示连接状态；电池可查看剩余电量。</p></div><div class="feature-description" id="monitor-description-1-0" tabindex="0"><h4>白平衡</h4><p>调整相机白平衡。</p></div><div class="feature-description" id="monitor-description-1-1" tabindex="0"><h4>对焦模式</h4><p>选择单次、连续或手动对焦等方式。</p></div><div class="feature-description" id="monitor-description-1-2" tabindex="0"><h4>对焦区域</h4><p>选择画面中参与对焦的范围，如单点或宽区域。</p></div><div class="feature-description" id="monitor-description-1-3" tabindex="0"><h4>对焦框</h4><p>显示或隐藏对焦框。</p></div><div class="feature-description" id="monitor-description-1-4" tabindex="0"><h4>优化校准</h4><p>支持已有预设切换，点槽位对应画笔更换或清除。可用内置或文件夹中的 .np3，暂不支持灵活色彩的 .np3。</p></div><div class="feature-description" id="monitor-description-1-5" tabindex="0"><h4>完全控制</h4><p>部分机型开启后可调更多参数，机身操作可能受限。退出监看会解除。</p></div><div class="feature-description" id="monitor-description-2-0" tabindex="0"><h4>直方图</h4><p>看画面明暗分布：左暗右亮。点按切换 RGB（红绿蓝）、亮度或关闭。</p></div><div class="feature-description" id="monitor-description-2-1" tabindex="0"><h4>曝光辅助</h4><p>斑马纹标出亮部，伪色用颜色区分明暗。点按依次切换两种效果或关闭。</p></div><div class="feature-description" id="monitor-description-2-2" tabindex="0"><h4>曝光尺</h4><p>看相机的曝光指示，判断曝光偏亮还是偏暗。</p></div><div class="feature-description" id="monitor-description-2-3" tabindex="0"><h4>波形图</h4><p>横向对应画面位置，波形越高越亮。点按切换亮度、RGB 或关闭。</p></div><div class="feature-description" id="monitor-description-2-4" tabindex="0"><h4>LUT</h4><p>选含 .cube 文件的文件夹，支持文件夹中一层子文件夹作分类。只改变监看颜色，不会影响相机产出的照片或视频，不能与伪色同用。</p></div><div class="feature-description" id="monitor-description-3-0" tabindex="0"><h4>高清监看</h4><p>切换监看清晰度，不改变相机照片和录像的画质。</p></div><div class="feature-description" id="monitor-description-3-1" tabindex="0"><h4>帧率显示</h4><p>显示监看每秒收到的画面数，不是相机录像帧率。</p></div><div class="feature-description" id="monitor-description-3-2" tabindex="0"><h4>音频电平</h4><p>显示相机左右声道的音量，仅录像模式可用。</p></div><div class="feature-description" id="monitor-description-3-3" tabindex="0"><h4>监看录制</h4><p>将监看画面录成视频存到手机，支持暂停，需高级版；iOS 版不提供。与相机录像独立，优先用手机麦克风；不录入监看缩放、LUT 和辅助标记。</p></div><div class="feature-description" id="monitor-description-4-0" tabindex="0"><h4>参考线</h4><p>选择参考线帮助构图。</p></div><div class="feature-description" id="monitor-description-4-1" tabindex="0"><h4>水平仪</h4><p>显示相机是否倾斜，帮助保持画面水平。</p></div><div class="feature-description" id="monitor-description-4-2" tabindex="0"><h4>反挤压</h4><p>使用变形宽银幕镜头时，按镜头倍率拉宽画面；普通镜头选 1×。</p></div><div class="feature-description" id="monitor-description-4-3" tabindex="0"><h4>锁定布局</h4><p>固定当前横竖屏方向，解锁后才能旋转；不影响拍摄操作。</p></div><div class="feature-description" id="monitor-description-4-4" tabindex="0"><h4>旋转布局</h4><p>切换竖屏或左右横屏；锁定时先解锁。</p></div><div class="feature-description" id="monitor-description-4-5" tabindex="0"><h4>管理工具</h4><p>管理小工具显隐与顺序，拖动排序，点按显示或隐藏。照片、录像分别记住布局；隐藏辅助工具会关闭其效果。锁定和旋转不能移动或隐藏。</p></div><div class="feature-description" id="monitor-description-4-6" tabindex="0"><h4>横屏 DISP</h4><p>切换显示在监看画面上的信息。</p></div></div></section><p class="fine-print">监看录制可将画面保存到手机，支持暂停，需高级版。iOS 版不提供这项功能。<br>功能随相机、连接方式及拍摄模式而异。</p></div>
-</div></section>
-<section class="connection section-dark" id="connect"><div class="wrap">
-<div class="section-heading"><div><p class="eyebrow">04 / 连接方式</p><h2>无线轻装，<br>有线直连。</h2></div></div>
-<div class="connection-layout"><div class="connection-options" role="tablist" aria-label="连接方式" aria-orientation="vertical">
-<button role="tab" id="connect-ap" aria-controls="connect-panel-ap" aria-selected="true" tabindex="0"><span><b>相机热点 <small>Wi-Fi / AP</small></b></span><span class="option-arrow">↗</span></button>
-<button role="tab" id="connect-usb" aria-controls="connect-panel-usb" aria-selected="false" tabindex="-1"><span><b>有线直连 <small>USB</small></b></span><span class="option-arrow">↗</span></button>
-<button role="tab" id="connect-sta" aria-controls="connect-panel-sta" aria-selected="false" tabindex="-1"><span><b>同一网络 <small>Wi-Fi / STA</small></b></span><span class="option-arrow">↗</span></button>
-</div><div class="connection-visual"><div class="connection-drawing" aria-hidden="true"><div class="camera-outline"><div class="camera-hump"></div><div class="camera-dial"></div><span>Z</span><div class="camera-lens"><div></div></div><i></i></div><div class="connection-beam"><svg class="icon"><use href="#i-wifi"/></svg><span></span><span></span><span></span></div><div class="phone-outline"><i></i><img src="icon-320.png" width="52" height="52" alt=""><span>Z传</span></div><span class="connection-orbit"></span></div>
-<div class="connection-panels"><div id="connect-panel-ap" class="connection-panel" role="tabpanel" aria-labelledby="connect-ap" tabindex="0"><h3 class="connection-panel-title">相机热点</h3><ol class="connection-steps"><li>开启相机 Wi-Fi</li><li>手机连入相机热点，再返回 Z传</li></ol></div>
-<div id="connect-panel-usb" class="connection-panel" role="tabpanel" aria-labelledby="connect-usb" tabindex="0"><h3 class="connection-panel-title">有线直连</h3><ol class="connection-steps"><li>用数据线连接相机与手机</li><li>按提示授予 USB 访问权限</li></ol><p>手机需支持 USB Host / OTG。</p></div>
-<div id="connect-panel-sta" class="connection-panel" role="tabpanel" aria-labelledby="connect-sta" tabindex="0"><h3 class="connection-panel-title">同一网络</h3><ol class="connection-steps"><li>相机选择“连接到计算机”</li><li>与手机接入同一网络，完成配对</li></ol><p>也可让相机接入手机热点。</p></div>
-</div></div></div></div></section>
-<section class="plans section-light" id="plans"><div class="wrap">
-<div class="section-heading"><div><p class="eyebrow">05 / 版本权益</p><h2>免费起步，<br>按需升级。</h2></div></div>
-<div class="plans-grid"><article class="plan-card"><h3>免费版</h3><div class="plan-highlight"><strong>25 <small>个文件 / 天</small></strong></div><ul class="check-list"><li>单个文件不超过 400 MB</li><li>遥控与监看每天 5 分钟</li><li>照片筛选、预览、滤镜与边框</li><li>效果图使用默认水印</li></ul><div class="plan-downloads"><a href="https://apk.ztransfer.top/ZTransfer.apk" class="button button-outline">免费下载 Android 版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://apps.apple.com/app/id6830945574" class="button button-outline">App Store 下载 iOS 版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></article>
-<article class="plan-card plan-pro"><h3>高级版</h3><div class="plan-highlight"><strong>传输不限额度</strong><span>文件数量与单文件大小</span></div><ul class="check-list"><li>遥控与监看不限时</li><li>将监看画面录到手机</li><li>自定义文字与 Logo 水印</li><li>年费版或永久版可选</li></ul><a href="#download" class="button button-dark">下载后了解高级版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><p class="fine-print">价格与有效期以 App 内为准。iOS 版不提供手机端监看录制，实际能力受设备条件影响。</p></article></div></div></section>
-<section class="faq section-light" id="faq"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">开始使用</p><h2>常见问题。</h2></div></div><div class="faq-layout"><div class="faq-questions" role="tablist" aria-label="常见问题" aria-orientation="vertical"><button type="button" role="tab" id="faq-question-0" aria-controls="faq-answer-0" aria-selected="true" tabindex="0"><span>我的相机型号支持吗？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" role="tab" id="faq-question-1" aria-controls="faq-answer-1" aria-selected="false" tabindex="-1"><span>无线传输会消耗手机流量吗？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" role="tab" id="faq-question-2" aria-controls="faq-answer-2" aria-selected="false" tabindex="-1"><span>RAW 格式可以传输吗？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" role="tab" id="faq-question-3" aria-controls="faq-answer-3" aria-selected="false" tabindex="-1"><span>高级版可以在多台设备上使用吗？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" role="tab" id="faq-question-4" aria-controls="faq-answer-4" aria-selected="false" tabindex="-1"><span>鸿蒙手机可以使用吗？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" role="tab" id="faq-question-5" aria-controls="faq-answer-5" aria-selected="false" tabindex="-1"><span>下载后怎样安装？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button><button type="button" role="tab" id="faq-question-6" aria-controls="faq-answer-6" aria-selected="false" tabindex="-1"><span>iOS 版在哪里下载？</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></div><div class="faq-answers"><div class="faq-answer" role="tabpanel" id="faq-answer-0" aria-labelledby="faq-question-0" tabindex="0"><h3>我的相机型号支持吗？</h3><p>尼康 Z 系列全机型支持，D 系列支持部分机型。具体连接方式与功能因机型而异，建议先用免费版试连。</p></div><div class="faq-answer" role="tabpanel" id="faq-answer-1" aria-labelledby="faq-question-1" tabindex="0"><h3>无线传输会消耗手机流量吗？</h3><p>文件通过本地 Wi-Fi 传输，不消耗手机流量；使用手机热点也是如此。激活、授权验证和更新等功能需要联网。</p></div><div class="faq-answer" role="tabpanel" id="faq-answer-2" aria-labelledby="faq-question-2" tabindex="0"><h3>RAW 格式可以传输吗？</h3><p>可以。支持尼康 NEF（RAW）原文件传输，保留原始数据与后期空间。</p></div><div class="faq-answer" role="tabpanel" id="faq-answer-3" aria-labelledby="faq-question-3" tabindex="0"><h3>高级版可以在多台设备上使用吗？</h3><p>不可以。高级版一机一码，一个激活码绑定一台手机；多台手机需要分别激活。</p></div><div class="faq-answer" role="tabpanel" id="faq-answer-4" aria-labelledby="faq-question-4" tabindex="0"><h3>鸿蒙手机可以使用吗？</h3><p>可以。通过卓易通安装并运行 Z传的 Android 版即可。</p></div><div class="faq-answer" role="tabpanel" id="faq-answer-5" aria-labelledby="faq-question-5" tabindex="0"><h3>下载后怎样安装？</h3><p>Android 版下载 APK 后打开文件，按系统提示允许当前浏览器或文件管理器安装应用，再完成安装。iOS 版在 App Store 安装。</p></div><div class="faq-answer" role="tabpanel" id="faq-answer-6" aria-labelledby="faq-question-6" tabindex="0"><h3>iOS 版在哪里下载？</h3><p>在 App Store 搜索「Z传」，或打开本页的 App Store 按钮。需要 iPhone 或 iPad，系统为 iOS 16 或 iPadOS 16 及以上。App 可免费下载；高级版在 App 内购买，与 Android 激活码不通用。</p></div></div></div></div></section>
-<section class="download" id="download"><div class="wrap download-layout"><div><h2>连接相机，<br>开始传图。</h2><div class="download-actions"><a class="button button-dark" href="https://apk.ztransfer.top/ZTransfer.apk"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> 免费下载 Android 版</a><a class="button button-paper" href="https://apps.apple.com/app/id6830945574">App Store 下载 iOS 版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><p class="download-requirement">Android 8.0 及以上 · iOS 16 及以上</p><p class="download-help">安装或连接遇到问题，联系 QQ <button class="copy-contact" type="button" data-copy="953000922" aria-label="复制 QQ 号 953000922">953000922 <span>复制 ↗</span></button><span class="copy-status" role="status" aria-live="polite"></span></p></div><div class="download-mark" aria-hidden="true"><img src="icon-320.png" width="170" height="170" alt=""></div></div></section>
+  <div class="story">
+    <div class="stage">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="landscape" aria-hidden="true">
+          <img class="current" src="assets/ridge.webp" alt="" width="1672" height="941" fetchpriority="high">
+          <img src="assets/alpine-dawn.webp" alt="" width="1600" height="901" fetchpriority="low">
+          <img class="coast" src="assets/effects-coast.webp" alt="" width="1200" height="800" fetchpriority="low">
+          <div class="shade">
+          </div>
+          <span class="focus-ring"></span>
+        </div>
+        <div class="hero-copy wrap">
+          <p class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-aperture"/></svg>尼康相机助手<span></span>ZTRANSFER</p>
+          <h1 id="hero-title">原片到手，<br>分享顺手<span>。</span></h1>
+          <p class="subtitle">用 Z传，在手机上轻松选片、传图、调色和遥控拍摄。</p>
+          <div class="downloads">
+            <a class="button android" href="https://apk.ztransfer.top/ZTransfer.apk"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg>Android 下载</a>
+            <a class="button apple" href="https://apps.apple.com/app/id6830945574" aria-label="在 App Store 下载 iOS 版"><svg class="icon" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
+          </div>
+        </div>
+        <div class="hero-base wide">
+          <a href="#workflow"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>滑动探索</a>
+          <div class="frames" role="group" aria-label="切换封面照片">
+            <button type="button" aria-label="上一张"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <button type="button" aria-label="雾中山脊" aria-pressed="true"><img src="assets/ridge.webp" alt=""></button>
+            <button type="button" aria-label="雪山晨光" aria-pressed="false"><img src="assets/alpine-dawn-small.webp" alt=""></button>
+            <button type="button" aria-label="海边花影" aria-pressed="false"><img src="assets/effects-coast.webp" alt=""></button>
+            <button type="button" aria-label="下一张"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </section>
+      <article class="scene transfer" id="workflow">
+        <div class="wrap scene-layout">
+          <div class="copy">
+            <p class="eyebrow">01　选片与传输</p>
+            <h2>轻松选片，<br>原片无损直传。</h2>
+            <p>按日期、格式或评级筛选，整组带走连拍照片。开启实时传输，边拍边传。</p>
+            <a href="#panel-select">查看选片与传输设置 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="studio" aria-hidden="true">
+            <div class="handset">
+              <img class="print behind" src="assets/alpine-dawn-small.webp" alt="">
+              <img class="print ahead" src="assets/effects-coast.webp" alt="">
+              <div class="screen">
+                <img src="assets/ridge.webp" alt="">
+              </div>
+              <div class="transfer-state">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg><b>RAW</b><span class="percent">100%</span></span>
+                <div class="meter">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="scene color" id="develop">
+        <div class="wrap scene-layout">
+          <div class="copy">
+            <p class="eyebrow">02　照片效果</p>
+            <h2>自由调色，<br>留住那天的光。</h2>
+            <p>选好滤镜或 LUT，添一点胶片颗粒，整组照片一次调好。效果另存，原片安心保留。</p>
+            <a href="#effects">了解照片效果 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="studio">
+            <div class="proof">
+              <div class="comparison">
+                <img src="assets/effects-coast.webp" alt="海边三角梅的黑白与彩色对比">
+                <img class="processed" src="assets/effects-coast.webp" alt="">
+                <span class="divider" aria-hidden="true"></span>
+                <input type="range" value="36" min="0" max="100" aria-label="调整黑白照片占比" dir="ltr">
+              </div>
+              <p><span>黑白</span><svg class="icon" aria-hidden="true"><use href="#i-aperture"/></svg><span>彩色</span></p>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="scene monitor" id="shoot">
+        <div class="wrap scene-layout">
+          <div class="copy">
+            <p class="eyebrow">03　监看与遥控</p>
+            <h2>走进画面，<br>从容按下快门。</h2>
+            <p>用手机取景、对焦、调参数。配合直方图和曝光辅助，拍合影也能自己掌镜。</p>
+            <a href="#remote">探索监看工具 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="studio">
+            <div class="finder">
+              <img src="assets/monitor-cat.webp" alt="模拟取景器里的橘猫">
+              <div class="grid-lines" aria-hidden="true">
+              </div>
+              <span class="focus-ring"></span>
+              <span class="mode">M　 AF-S</span>
+              <button type="button" aria-label="体验遥控快门"></button>
+              <div class="snapshot" aria-hidden="true">
+                <img src="assets/monitor-cat.webp" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <nav class="chapters" aria-label="切换功能展示">
+        <a href="#workflow">选片传输</a><a href="#develop">照片效果</a><a href="#shoot">监看遥控</a>
+      </nav>
+    </div>
+  </div>
+  <section class="manual wrap" id="guide">
+    <p class="eyebrow">功能指南</p>
+    <h2>深入了解 Z传</h2>
+    <details id="panel-select">
+      <summary><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>选片与传输设置</summary>
+      <div class="guide-panel">
+        <figure class="app-showcase showcase-selection">
+          <div class="showcase-stage">
+            <div class="shot-card shot-main">
+              <span class="app-crop crop-gallery"><img src="assets/screenshots/gallery.webp" alt="相机照片按日期分组，NEF 与 JPG 一起浏览" width="1080" height="2374" loading="lazy" decoding="async"></span>
+            </div>
+            <div class="shot-card shot-detail">
+              <span class="app-crop crop-filters"><img src="assets/screenshots/filters.webp" alt="筛选面板包含类型、保护、连拍、未传与日期" width="1080" height="2374" loading="lazy" decoding="async"></span>
+            </div>
+          </div>
+        </figure>
+        <div class="gallery-settings">
+          <section class="feature-browser" data-feature-browser aria-label="使用设置">
+            <header class="feature-browser-head">
+              <h3>使用设置</h3>
+            </header>
+            <div class="feature-categories" role="tablist" aria-label="使用设置分类">
+              <button type="button" role="tab" id="settings-category-0" aria-controls="settings-group-0" aria-selected="true" tabindex="0">传输</button>
+              <button type="button" role="tab" id="settings-category-1" aria-controls="settings-group-1" aria-selected="false" tabindex="-1">照片列表</button>
+              <button type="button" role="tab" id="settings-category-2" aria-controls="settings-group-2" aria-selected="false" tabindex="-1">照片效果</button>
+              <button type="button" role="tab" id="settings-category-3" aria-controls="settings-group-3" aria-selected="false" tabindex="-1">外观与操作</button>
+              <button type="button" role="tab" id="settings-category-4" aria-controls="settings-group-4" aria-selected="false" tabindex="-1">版本与反馈</button>
+            </div>
+            <div class="feature-groups">
+              <div class="feature-group" role="tabpanel" id="settings-group-0" aria-labelledby="settings-category-0">
+                <h4 class="feature-group-title">传输</h4>
+                <div class="feature-buttons" role="group" aria-label="传输功能">
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-0-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-folder"/></svg></span><span>传输目录</span></button>
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-0-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-folders"/></svg></span><span>存放方式</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-0-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span><span>实时传输</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-0-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span>选完再传</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="settings-group-1" aria-labelledby="settings-category-1">
+                <h4 class="feature-group-title">照片列表</h4>
+                <div class="feature-buttons" role="group" aria-label="照片列表功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-1-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><span>每行数量</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-1-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-stack"/></svg></span><span>连拍成组</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-1-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-touch"/></svg></span><span>照片操作</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-1-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-calendar"/></svg></span><span>照片加载范围</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="settings-group-2" aria-labelledby="settings-category-2">
+                <h4 class="feature-group-title">照片效果</h4>
+                <div class="feature-buttons" role="group" aria-label="照片效果功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-2-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-toggle"/></svg></span><span>照片效果开关</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-2-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg></span><span>编辑照片效果</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="settings-group-3" aria-labelledby="settings-category-3">
+                <h4 class="feature-group-title">外观与操作</h4>
+                <div class="feature-buttons" role="group" aria-label="外观与操作功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-3-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-theme"/></svg></span><span>明暗</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-1"><span class="guide-mark" aria-hidden="true">A/文</span><span>语言</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-layers"/></svg></span><span>按钮风格</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-touch"/></svg></span><span>触感反馈</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-3-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-screen"/></svg></span><span>屏幕常亮</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="settings-group-4" aria-labelledby="settings-category-4">
+                <h4 class="feature-group-title">版本与反馈</h4>
+                <div class="feature-buttons" role="group" aria-label="版本与反馈功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="settings-description-4-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-spark"/></svg></span><span>解锁高级版</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-calendar"/></svg></span><span>续费</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span><span>更新</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-phone"/></svg></span><span>换机</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="settings-description-4-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-message"/></svg></span><span>反馈</span></button>
+                </div>
+              </div>
+            </div>
+            <div class="feature-descriptions">
+              <div class="feature-description" id="settings-description-0-0" tabindex="0">
+                <h4>传输目录</h4>
+                <p>选择照片、RAW 和视频的保存文件夹。</p>
+              </div>
+              <div class="feature-description" id="settings-description-0-1" tabindex="0">
+                <h4>存放方式</h4>
+                <p>统一保存，或按拍摄日期、文件类型分文件夹，效果图单独保存。</p>
+              </div>
+              <div class="feature-description" id="settings-description-0-2" tabindex="0">
+                <h4>实时传输</h4>
+                <p>按所选类型，将新拍摄的全部、JPG、RAW 或视频自动加入队列。</p>
+              </div>
+              <div class="feature-description" id="settings-description-0-3" tabindex="0">
+                <h4>选完再传</h4>
+                <p>挑选入队后不会立即传输，适合预览大图挑选照片时开启。</p>
+              </div>
+              <div class="feature-description" id="settings-description-1-0" tabindex="0">
+                <h4>每行数量</h4>
+                <p>调整照片列表每行显示的数量。</p>
+              </div>
+              <div class="feature-description" id="settings-description-1-1" tabindex="0">
+                <h4>连拍成组</h4>
+                <p>将连拍合为一组，展开后逐张查看。</p>
+              </div>
+              <div class="feature-description" id="settings-description-1-2" tabindex="0">
+                <h4>照片操作</h4>
+                <p>切换点击与长按的预览、传输操作。</p>
+              </div>
+              <div class="feature-description" id="settings-description-1-3" tabindex="0">
+                <h4>照片加载范围</h4>
+                <p>按有照片的日期计数。选「5日」会加载最近 5 个有照片的日期，没拍照的日子不计入。</p>
+              </div>
+              <div class="feature-description" id="settings-description-2-0" tabindex="0">
+                <h4>照片效果开关</h4>
+                <p>在照片列表的设置中控制是否生成效果图，关闭后保留参数。</p>
+              </div>
+              <div class="feature-description" id="settings-description-2-1" tabindex="0">
+                <h4>编辑照片效果</h4>
+                <p>从照片列表打开设置，点卡片编辑，开启照片效果后，也可从 JPG 大图预览进入。</p>
+              </div>
+              <div class="feature-description" id="settings-description-3-0" tabindex="0">
+                <h4>明暗</h4>
+                <p>跟随系统，或固定使用深色、浅色。</p>
+              </div>
+              <div class="feature-description" id="settings-description-3-1" tabindex="0">
+                <h4>语言</h4>
+                <p>跟随系统，或选择应用语言。</p>
+              </div>
+              <div class="feature-description" id="settings-description-3-2" tabindex="0">
+                <h4>按钮风格</h4>
+                <p>更换按钮的外观材质。</p>
+              </div>
+              <div class="feature-description" id="settings-description-3-3" tabindex="0">
+                <h4>触感反馈</h4>
+                <p>开启或关闭操作时的振动。</p>
+              </div>
+              <div class="feature-description" id="settings-description-3-4" tabindex="0">
+                <h4>屏幕常亮</h4>
+                <p>使用 App 时保持屏幕亮起。</p>
+              </div>
+              <div class="feature-description" id="settings-description-4-0" tabindex="0">
+                <h4>解锁高级版</h4>
+                <p>免费用户可查看高级版权益并激活。</p>
+              </div>
+              <div class="feature-description" id="settings-description-4-1" tabindex="0">
+                <h4>续费</h4>
+                <p>有到期时间的高级版用户可续费，延长有效期。</p>
+              </div>
+              <div class="feature-description" id="settings-description-4-2" tabindex="0">
+                <h4>更新</h4>
+                <p>检查并下载新版本。</p>
+              </div>
+              <div class="feature-description" id="settings-description-4-3" tabindex="0">
+                <h4>换机</h4>
+                <p>高级版可复制激活码，在新设备激活后，本机恢复免费版。</p>
+              </div>
+              <div class="feature-description" id="settings-description-4-4" tabindex="0">
+                <h4>反馈</h4>
+                <p>复制客服 QQ 号。</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </details>
+    <details id="panel-transfer">
+      <summary><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>原片与视频传输</summary>
+      <article class="guide-panel" aria-labelledby="transfer-title">
+        <div class="transfer-copy">
+          <p class="eyebrow">从相机，到手机</p>
+          <h3 id="transfer-title">原片完整，进度清楚。</h3>
+          <p>NEF、JPEG 与视频，按原文件传输。<br>开启实时传输，新拍内容自动入队。</p>
+          <p class="transfer-detail">4 GB 以上视频也能传，中断后可续传。</p>
+          <p class="fine-print">速度与大文件能力取决于设备、连接及存储条件。</p>
+        </div>
+        <figure class="transfer-visual">
+          <div class="shot-card">
+            <span class="app-crop crop-queue"><img src="assets/screenshots/queue.webp" alt="传输、效果处理和完成状态，进度清晰可见" width="1080" height="2374" loading="lazy" decoding="async"></span>
+          </div>
+        </figure>
+      </article>
+    </details>
+    <details id="effects">
+      <summary><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg>滤镜、边框与水印</summary>
+      <div class="guide-panel">
+        <div class="effects-copy">
+          <ul class="effects-points">
+            <li><b>滤镜调色，颗粒添质感</b>
+            <p>选择滤镜或 LUT，搭配胶片颗粒，找到喜欢的色彩。</p></li>
+            <li><b>边框留白，水印落款</b>
+            <p>用边框衬托画面，用文字或 Logo 留下署名。</p></li>
+            <li><b>一套效果，整组出片</b>
+            <p>手机里的照片也能批量处理，效果另存，原片留底。</p></li>
+          </ul>
+          <p class="fine-print">照片效果适用于 JPG / JPEG，自定义水印需高级版。</p>
+        </div>
+        <div class="effects-real" aria-label="照片预览与完整效果设置">
+          <div class="editor-composition">
+            <div class="editor-heading">
+              <span>效果</span><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+            </div>
+            <div class="editor-preview">
+              <img src="assets/effects-coast.webp" alt="阳光下的白墙、三角梅与蔚蓝海面" width="1200" height="800" loading="lazy" decoding="async">
+            </div>
+            <div class="editor-settings">
+              <div class="editor-setting">
+                <span class="app-crop crop-filter"><img src="assets/screenshots/editor.webp" alt="照片滤镜与强度设置" width="1080" height="2374" loading="lazy" decoding="async"></span>
+              </div>
+              <div class="editor-setting">
+                <span class="app-crop crop-lut"><img src="assets/screenshots/editor.webp" alt="LUT 开关与 LUT 设置" width="1080" height="2374" loading="lazy" decoding="async"></span>
+              </div>
+              <div class="editor-setting">
+                <span class="app-crop crop-grain"><img src="assets/screenshots/editor.webp" alt="胶片颗粒开关与强度设置" width="1080" height="2374" loading="lazy" decoding="async"></span>
+              </div>
+              <div class="editor-setting">
+                <span class="app-crop crop-frame"><img src="assets/screenshots/editor.webp" alt="边框开关与边框设置" width="1080" height="2374" loading="lazy" decoding="async"></span>
+              </div>
+              <div class="editor-setting">
+                <span class="app-crop crop-signature"><img src="assets/screenshots/local-effects.webp" alt="水印开关与水印设置" width="1080" height="2374" loading="lazy" decoding="async"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </details>
+    <details id="remote">
+      <summary><svg class="icon" aria-hidden="true"><use href="#guide-i-camera"/></svg>监看工具与相机控制</summary>
+      <div class="guide-panel">
+        <figure class="remote-device" aria-label="Z传监看与遥控界面">
+          <div class="phone-shell">
+            <div class="remote-composition">
+              <span class="app-crop crop-remote"><img src="assets/screenshots/remote.webp" alt="Z传完整监看界面及拍摄控制" width="1080" height="2374" loading="lazy" decoding="async"></span>
+              <div class="remote-scene">
+                <img src="assets/monitor-cat.webp" alt="一只歪头的橘猫坐在洒满阳光的工作台上" width="1200" height="800" loading="lazy" decoding="async">
+                <div class="scene-mode" aria-hidden="true">
+                  <span>M</span><span>MF</span>
+                </div>
+                <span class="scene-focus" aria-hidden="true"></span><span class="scene-meter" aria-hidden="true"></span><span class="scene-fps" aria-hidden="true">16.9 fps</span>
+              </div>
+            </div>
+          </div>
+        </figure>
+        <div class="remote-tools">
+          <section class="feature-browser" data-feature-browser aria-label="监看工具">
+            <header class="feature-browser-head">
+              <h3>监看工具</h3>
+            </header>
+            <div class="feature-categories" role="tablist" aria-label="监看工具分类">
+              <button type="button" role="tab" id="monitor-category-0" aria-controls="monitor-group-0" aria-selected="false" tabindex="-1">基本操作</button>
+              <button type="button" role="tab" id="monitor-category-1" aria-controls="monitor-group-1" aria-selected="false" tabindex="-1">相机控制</button>
+              <button type="button" role="tab" id="monitor-category-2" aria-controls="monitor-group-2" aria-selected="true" tabindex="0">曝光与色彩</button>
+              <button type="button" role="tab" id="monitor-category-3" aria-controls="monitor-group-3" aria-selected="false" tabindex="-1">画面辅助</button>
+              <button type="button" role="tab" id="monitor-category-4" aria-controls="monitor-group-4" aria-selected="false" tabindex="-1">布局与工具</button>
+            </div>
+            <div class="feature-groups">
+              <div class="feature-group" role="tabpanel" id="monitor-group-0" aria-labelledby="monitor-category-0">
+                <h4 class="feature-group-title">基本操作</h4>
+                <div class="feature-buttons" role="group" aria-label="基本操作功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-0-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-camera"/></svg></span><span>拍照与相机录像</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-focus"/></svg></span><span>画面操作</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg></span><span>拍摄参数</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg></span><span>回看</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-0-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-signal"/></svg></span><span>连接与电量</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="monitor-group-1" aria-labelledby="monitor-category-1">
+                <h4 class="feature-group-title">相机控制</h4>
+                <div class="feature-buttons" role="group" aria-label="相机控制功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-1-0"><span class="guide-mark" aria-hidden="true">WB</span><span>白平衡</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-1"><span class="guide-mark" aria-hidden="true">AF</span><span>对焦模式</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-focus"/></svg></span><span>对焦区域</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-frame"/></svg></span><span>对焦框</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-preset"/></svg></span><span>优化校准</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-1-5"><span class="guide-mark" aria-hidden="true">PC</span><span>完全控制</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="monitor-group-2" aria-labelledby="monitor-category-2">
+                <h4 class="feature-group-title">曝光与色彩</h4>
+                <div class="feature-buttons" role="group" aria-label="曝光与色彩功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-2-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-histogram"/></svg></span><span>直方图</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-zebra"/></svg></span><span>曝光辅助</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-2"><span class="guide-mark" aria-hidden="true">±EV</span><span>曝光尺</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-wave"/></svg></span><span>波形图</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-2-4"><span class="guide-mark" aria-hidden="true">LUT</span><span>LUT</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="monitor-group-3" aria-labelledby="monitor-category-3">
+                <h4 class="feature-group-title">画面辅助</h4>
+                <div class="feature-buttons" role="group" aria-label="画面辅助功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-3-0"><span class="guide-mark" aria-hidden="true">HD</span><span>高清监看</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-3-1"><span class="guide-mark" aria-hidden="true">FPS</span><span>帧率显示</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-3-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-audio"/></svg></span><span>音频电平</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-3-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-record"/></svg></span><span>监看录制</span></button>
+                </div>
+              </div>
+              <div class="feature-group" role="tabpanel" id="monitor-group-4" aria-labelledby="monitor-category-4">
+                <h4 class="feature-group-title">布局与工具</h4>
+                <div class="feature-buttons" role="group" aria-label="布局与工具功能">
+                  <button class="feature-button" type="button" aria-pressed="true" aria-controls="monitor-description-4-0"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><span>参考线</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-1"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-level"/></svg></span><span>水平仪</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-2"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-expand"/></svg></span><span>反挤压</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-3"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-lock"/></svg></span><span>锁定布局</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-4"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-rotate"/></svg></span><span>旋转布局</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-5"><span class="guide-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#guide-i-sliders"/></svg></span><span>管理工具</span></button>
+                  <button class="feature-button" type="button" aria-pressed="false" aria-controls="monitor-description-4-6"><span class="guide-mark" aria-hidden="true">DISP</span><span>横屏 DISP</span></button>
+                </div>
+              </div>
+            </div>
+            <div class="feature-descriptions">
+              <div class="feature-description" id="monitor-description-0-0" tabindex="0">
+                <h4>拍照与相机录像</h4>
+                <p>圆形快门按钮可以拍照、开始或停止录像，长按对焦，松手拍摄，移出按钮取消。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-0-1" tabindex="0">
+                <h4>画面操作</h4>
+                <p>追焦功能下，点击画面选择追焦目标，再点一次取消追焦。双指缩放，放大后可拖动，双击还原。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-0-2" tabindex="0">
+                <h4>拍摄参数</h4>
+                <p>按住拨轮上下拖动可快速调节曝光补偿、ISO、光圈和快门速度，ISO 上的 AUTO 按钮为自动 ISO 开关。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-0-3" tabindex="0">
+                <h4>回看</h4>
+                <p>照片模式下查看最新照片，左右翻页，双击或双指缩放，单击退出。同名 JPG+NEF 只显示一次。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-0-4" tabindex="0">
+                <h4>连接与电量</h4>
+                <p>顶部显示连接状态，电池可查看剩余电量。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-1-0" tabindex="0">
+                <h4>白平衡</h4>
+                <p>调整相机白平衡。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-1-1" tabindex="0">
+                <h4>对焦模式</h4>
+                <p>选择单次、连续或手动对焦等方式。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-1-2" tabindex="0">
+                <h4>对焦区域</h4>
+                <p>选择画面中参与对焦的范围，如单点或宽区域。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-1-3" tabindex="0">
+                <h4>对焦框</h4>
+                <p>显示或隐藏对焦框。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-1-4" tabindex="0">
+                <h4>优化校准</h4>
+                <p>支持已有预设切换，点槽位对应画笔更换或清除。可用内置或文件夹中的 .np3，暂不支持灵活色彩的 .np3。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-1-5" tabindex="0">
+                <h4>完全控制</h4>
+                <p>部分机型开启后可调更多参数，机身操作可能受限。退出监看会解除。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-2-0" tabindex="0">
+                <h4>直方图</h4>
+                <p>看画面明暗分布，左暗右亮。点按切换 RGB（红绿蓝）、亮度或关闭。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-2-1" tabindex="0">
+                <h4>曝光辅助</h4>
+                <p>斑马纹标出亮部，伪色用颜色区分明暗。点按依次切换两种效果或关闭。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-2-2" tabindex="0">
+                <h4>曝光尺</h4>
+                <p>看相机的曝光指示，判断曝光偏亮还是偏暗。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-2-3" tabindex="0">
+                <h4>波形图</h4>
+                <p>横向对应画面位置，波形越高越亮。点按切换亮度、RGB 或关闭。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-2-4" tabindex="0">
+                <h4>LUT</h4>
+                <p>选含 .cube 文件的文件夹，支持文件夹中一层子文件夹作分类。只改变监看颜色，不会影响相机产出的照片或视频，不能与伪色同用。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-3-0" tabindex="0">
+                <h4>高清监看</h4>
+                <p>切换监看清晰度，不改变相机照片和录像的画质。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-3-1" tabindex="0">
+                <h4>帧率显示</h4>
+                <p>显示监看每秒收到的画面数，不是相机录像帧率。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-3-2" tabindex="0">
+                <h4>音频电平</h4>
+                <p>显示相机左右声道的音量，仅录像模式可用。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-3-3" tabindex="0">
+                <h4>监看录制</h4>
+                <p>将监看画面录成视频存到手机，支持暂停，需高级版，iOS 版不提供。与相机录像独立，优先用手机麦克风，不录入监看缩放、LUT 和辅助标记。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-0" tabindex="0">
+                <h4>参考线</h4>
+                <p>选择参考线帮助构图。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-1" tabindex="0">
+                <h4>水平仪</h4>
+                <p>显示相机是否倾斜，帮助保持画面水平。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-2" tabindex="0">
+                <h4>反挤压</h4>
+                <p>使用变形宽银幕镜头时，按镜头倍率拉宽画面，普通镜头选 1×。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-3" tabindex="0">
+                <h4>锁定布局</h4>
+                <p>固定当前横竖屏方向，解锁后才能旋转，不影响拍摄操作。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-4" tabindex="0">
+                <h4>旋转布局</h4>
+                <p>切换竖屏或左右横屏，锁定时先解锁。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-5" tabindex="0">
+                <h4>管理工具</h4>
+                <p>管理小工具显隐与顺序，拖动排序，点按显示或隐藏。照片、录像分别记住布局，隐藏辅助工具会关闭其效果。锁定和旋转不能移动或隐藏。</p>
+              </div>
+              <div class="feature-description" id="monitor-description-4-6" tabindex="0">
+                <h4>横屏 DISP</h4>
+                <p>切换显示在监看画面上的信息。</p>
+              </div>
+            </div>
+          </section>
+          <p class="fine-print">监看录制可将画面保存到手机，支持暂停，需高级版。iOS 版不提供这项功能。<br>功能随相机、连接方式及拍摄模式而异。</p>
+        </div>
+      </div>
+    </details>
+  </section>
+  <section class="connection" id="connect">
+    <div class="wrap">
+      <p class="eyebrow">连接方式</p>
+      <h2>无线轻装，有线直连。</h2>
+      <div class="connection-layout">
+        <div class="connection-options" role="tablist" aria-label="连接方式" aria-orientation="vertical">
+          <button role="tab" id="connect-ap" aria-controls="connect-panel-ap" aria-selected="true" tabindex="0"><span><b>相机热点 <small>Wi-Fi / AP</small></b></span><span class="option-arrow">↗</span></button>
+          <button role="tab" id="connect-usb" aria-controls="connect-panel-usb" aria-selected="false" tabindex="-1"><span><b>有线直连 <small>USB</small></b></span><span class="option-arrow">↗</span></button>
+          <button role="tab" id="connect-sta" aria-controls="connect-panel-sta" aria-selected="false" tabindex="-1"><span><b>同一网络 <small>Wi-Fi / STA</small></b></span><span class="option-arrow">↗</span></button>
+        </div>
+        <div class="connection-visual">
+          <div class="connection-drawing" aria-hidden="true">
+            <div class="camera-outline">
+              <div class="camera-hump">
+              </div>
+              <div class="camera-dial">
+              </div>
+              <span>Z</span>
+              <div class="camera-lens">
+                <div>
+                </div>
+              </div>
+              <i></i>
+            </div>
+            <div class="connection-beam">
+              <svg class="icon"><use href="#i-wifi"/></svg>
+            </div>
+            <div class="phone-outline">
+              <i></i><img src="icon-320.png" width="52" height="52" alt=""><span>Z传</span>
+            </div>
+            <span class="connection-orbit"></span>
+          </div>
+          <div class="connection-panels">
+            <div id="connect-panel-ap" class="connection-panel" role="tabpanel" aria-labelledby="connect-ap" tabindex="0">
+              <h3 class="connection-panel-title">相机热点</h3>
+              <ol class="connection-steps">
+                <li>开启相机 Wi-Fi</li>
+                <li>手机连入相机热点，再返回 Z传</li>
+              </ol>
+            </div>
+            <div id="connect-panel-usb" class="connection-panel" role="tabpanel" aria-labelledby="connect-usb" tabindex="0">
+              <h3 class="connection-panel-title">有线直连</h3>
+              <ol class="connection-steps">
+                <li>用数据线连接相机与手机</li>
+                <li>按提示授予 USB 访问权限</li>
+              </ol>
+              <p>手机需支持 USB Host / OTG。</p>
+            </div>
+            <div id="connect-panel-sta" class="connection-panel" role="tabpanel" aria-labelledby="connect-sta" tabindex="0">
+              <h3 class="connection-panel-title">同一网络</h3>
+              <ol class="connection-steps">
+                <li>相机选择“连接到计算机”</li>
+                <li>与手机接入同一网络，完成配对</li>
+              </ol>
+              <p>也可让相机接入手机热点。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="plans" id="plans">
+    <div class="wrap">
+      <p class="eyebrow">版本权益</p>
+      <h2>免费起步，按需升级。</h2>
+      <div class="plans-grid">
+        <article class="plan-card">
+          <h3>免费版</h3>
+          <div class="plan-highlight">
+            <strong>25 <small>个文件 / 天</small></strong>
+          </div>
+          <ul class="check-list">
+            <li>单个文件不超过 400 MB</li>
+            <li>遥控与监看每天 5 分钟</li>
+            <li>照片筛选、预览、滤镜与边框</li>
+            <li>效果图使用默认水印</li>
+          </ul>
+          <div class="plan-downloads">
+            <a href="https://apk.ztransfer.top/ZTransfer.apk" class="button button-outline">免费下载 Android 版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="https://apps.apple.com/app/id6830945574" class="button button-outline">App Store 下载 iOS 版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="plan-card plan-pro">
+          <h3>高级版</h3>
+          <div class="plan-highlight">
+            <strong>传输不限额度</strong><span>文件数量与单文件大小</span>
+          </div>
+          <ul class="check-list">
+            <li>遥控与监看不限时</li>
+            <li>将监看画面录到手机</li>
+            <li>自定义文字与 Logo 水印</li>
+            <li>年费版或永久版可选</li>
+          </ul>
+          <a href="#download" class="button button-upgrade">下载后了解高级版 <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="fine-print">价格与有效期以 App 内为准。iOS 版不提供手机端监看录制，实际能力受设备条件影响。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="faq wrap" id="faq">
+    <h2>常见问题</h2>
+    <details id="faq-answer-0">
+      <summary id="faq-question-0">我的相机型号支持吗？</summary>
+      <p>尼康 Z 系列全机型支持，D 系列支持部分机型。具体连接方式与功能因机型而异，建议先用免费版试连。</p>
+    </details>
+    <details id="faq-answer-1">
+      <summary id="faq-question-1">无线传输会消耗手机流量吗？</summary>
+      <p>文件通过本地 Wi-Fi 传输，不消耗手机流量，使用手机热点也是如此。激活、授权验证和更新等功能需要联网。</p>
+    </details>
+    <details id="faq-answer-2">
+      <summary id="faq-question-2">RAW 格式可以传输吗？</summary>
+      <p>可以。支持尼康 NEF（RAW）原文件传输，保留原始数据与后期空间。</p>
+    </details>
+    <details id="faq-answer-3">
+      <summary id="faq-question-3">高级版可以在多台设备上使用吗？</summary>
+      <p>不可以。高级版一机一码，一个激活码绑定一台手机，多台手机需要分别激活。</p>
+    </details>
+    <details id="faq-answer-4">
+      <summary id="faq-question-4">鸿蒙手机可以使用吗？</summary>
+      <p>可以。通过卓易通安装并运行 Z传的 Android 版即可。</p>
+    </details>
+    <details id="faq-answer-5">
+      <summary id="faq-question-5">下载后怎样安装？</summary>
+      <p>Android 安装包约 3.3 MB。下载 APK 后打开文件，按系统提示允许当前浏览器或文件管理器安装应用，再完成安装。iOS 版在 App Store 安装。</p>
+    </details>
+    <details id="faq-answer-6">
+      <summary id="faq-question-6">iOS 版在哪里下载？</summary>
+      <p>在 App Store 搜索「Z传」，或打开本页的 App Store 按钮。需要 iPhone 或 iPad，系统为 iOS 16 或 iPadOS 16 及以上。App 可免费下载，高级版在 App 内购买，与 Android 激活码不通用。</p>
+    </details>
+  </section>
+  <section class="download" id="download">
+    <div class="wrap">
+      <h2>下一张，从 Z传开始。</h2>
+      <div class="downloads">
+        <a class="button android" href="https://apk.ztransfer.top/ZTransfer.apk"><svg class="icon" aria-hidden="true"><use href="#i-android"/></svg>Android 下载</a>
+        <a class="button apple" href="https://apps.apple.com/app/id6830945574" aria-label="在 App Store 下载 iOS 版"><svg class="icon" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
+      </div>
+      <p class="requirement">Android 8.0 及以上 · iOS 16 及以上</p>
+      <p class="download-help">安装或连接遇到问题，联系 QQ
+      <button class="copy-contact" type="button" data-copy="953000922" aria-label="复制 QQ 号 953000922">953000922 <span>复制 ↗</span></button><span class="copy-status" role="status" aria-live="polite"></span></p>
+    </div>
+  </section>
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#"><img src="icon-320.png" width="30" height="30" alt=""><span>Z传 <small>ZTRANSFER</small></span></a><a href="#" class="back-top">返回顶部 ↑</a></div><div class="footer-bottom"><p>© <span id="year">2026</span> ZTransfer · 非尼康官方产品</p><div><a href="/ios/privacy/">iOS 隐私政策</a><a href="/ios/terms/">iOS 使用条款</a><a href="/ios/support/">iOS 帮助与支持</a><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">辽ICP备2025050413号-2</a><a class="police-registration" href="https://beian.mps.gov.cn/#/query/webSearch?code=35020302037823" target="_blank" rel="noopener noreferrer"><img src="assets/police-registration.png" width="14" height="14" alt="" loading="lazy"><span>闽公网安备35020302037823号</span></a></div></div></div></footer>
+<footer class="footer">
+  <div class="wide">
+    <div class="footer-top">
+      <a class="brand" href="#main" aria-label="Z传，返回首页"><svg aria-hidden="true" viewBox="28 35 52 38"><use href="#z-mark"/></svg>Z传</a><a href="#" class="back-top">返回顶部 ↑</a>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> ZTransfer · 非尼康官方产品</p>
+      <div>
+        <a href="/ios/privacy/">iOS 隐私政策</a><a href="/ios/terms/">iOS 使用条款</a><a href="/ios/support/">iOS 帮助与支持</a><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">辽ICP备2025050413号-2</a><a class="police-registration" href="https://beian.mps.gov.cn/#/query/webSearch?code=35020302037823" target="_blank" rel="noopener noreferrer"><img src="assets/police-registration.png" width="14" height="14" alt="" loading="lazy"><span>闽公网安备35020302037823号</span></a>
+      </div>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
